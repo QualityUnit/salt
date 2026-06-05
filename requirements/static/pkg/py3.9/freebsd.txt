@@ -117,7 +117,7 @@ tornado==6.3.3
     # via -r requirements/base.txt
 typing-extensions==4.8.0
     # via pydantic
-urllib3==1.26.18
+urllib3==2.7.0
     # via requests
 yarl==1.9.4
     # via aiohttp
